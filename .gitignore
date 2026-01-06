@@ -1,0 +1,14 @@
+# ===== FRONTEND =====
+frontend/node_modules
+frontend/build
+frontend/.env
+
+# ===== BACKEND =====
+backend/target
+backend/.env
+backend/.classpath
+backend/.project
+backend/.settings
+
+# ===== COMMON =====
+.DS_Store
